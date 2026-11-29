@@ -2,7 +2,7 @@
 
 **The public web as clean data. No login. Pay per result.**
 
-Scrapers for Threads, YouTube, the Meta Ad Library, Google AI Overviews and any website. Clean JSON or spreadsheets in minutes, and nothing to pay when a search comes back empty.
+12 scrapers for Threads, YouTube, Instagram, the Meta Ad Library, Google AI Overviews and any website. Clean JSON or spreadsheets in minutes, and nothing to pay when a search comes back empty.
 
 | | |
 |---|---|
