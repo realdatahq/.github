@@ -8,5 +8,4 @@
 |---|---|
 | Website | [realdatahq.com](https://realdatahq.com) |
 | All scrapers | [apify.com/bright_money](https://apify.com/bright_money) |
-| Runnable examples | [real-data-scrapers](https://github.com/realdatahq/real-data-scrapers) |
 | AI agents | every scraper works as a tool through the [Apify MCP server](https://mcp.apify.com) |
