@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://realdatahq.com"><img src="./banner.png" alt="Real Data: public web data, ready to use. Tech stacks, company lists, Shopify stores and social scrapers." width="100%"></a>
+  <a href="https://realdatahq.com"><img src="./banner.png?v=2" alt="Real Data: public web data, ready to use. Tech stacks, company lists, Shopify stores and social scrapers." width="100%"></a>
 </p>
 
 <p align="center">
