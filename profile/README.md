@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <a href="https://glama.ai/mcp/servers/realdatahq/realdata-techstack"><img src="https://glama.ai/mcp/servers/realdatahq/realdata-techstack/badges/score.svg" alt="Glama MCP score" height="20"></a>
+  <a href="https://glama.ai/mcp/servers/realdatahq/realdata-techstack"><img src="https://glama.ai/mcp/servers/realdatahq/realdata-techstack/badges/score.svg?v=20261215" alt="Glama MCP score" height="20"></a>
   <a href="https://www.npmjs.com/package/realdata-techstack"><img src="https://img.shields.io/npm/v/realdata-techstack?color=1238ff&label=npm" alt="npm version" height="20"></a>
   <a href="https://www.npmjs.com/package/n8n-nodes-realdata"><img src="https://img.shields.io/badge/n8n-verified%20node-EA4B71" alt="n8n verified node" height="20"></a>
   <a href="https://realdatahq.com/companies-using"><img src="https://img.shields.io/badge/lists-1%2C353-1238ff" alt="1,353 lists" height="20"></a>
