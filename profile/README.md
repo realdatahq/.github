@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://realdatahq.com"><img src="./banner.png" alt="Real Data: see which companies run any tool. Tech stack lookups and companies using lists, from $3." width="100%"></a>
+  <a href="https://realdatahq.com"><img src="./banner.png" alt="Real Data: public web data, ready to use. Tech stacks, company lists, Shopify stores and social scrapers." width="100%"></a>
 </p>
 
 <p align="center">
@@ -10,7 +10,11 @@
   <a href="https://realdatahq.com/tech-stack-api"><img src="https://img.shields.io/badge/lookups-%243%20per%201%2C000-0b0b14" alt="$3 per 1,000 lookups" height="20"></a>
 </p>
 
-**Real Data finds what any website is built with, and which websites use any tool.** Our own crawl of 615,818 websites plus HTTP Archive history, with first seen and last seen dates for every detection.
+**Real Data turns the public web into clean data you can use the same day.** Three product lines, all paid per result, no subscription:
+
+1. **Tech stack data:** what any website is built with, and lists of the companies using any of 1,353 tools, from our own crawl of 615,818 websites plus HTTP Archive history.
+2. **Shopify store data:** 910,495 stores confirmed on Shopify, with theme, apps, country and traffic band.
+3. **Social and web scrapers:** Threads, YouTube, Instagram, the Facebook Ads Library, Google News and Google AI Overviews, with no login needed.
 
 ### Popular lists
 
@@ -22,6 +26,27 @@
 </table>
 
 <sub>Counts from our December 2026 crawl. Every list is one CSV for $3: <a href="https://realdatahq.com/companies-using">browse all 1,353 lists</a>.</sub>
+
+### Shopify store data
+
+| | |
+|---|---|
+| <img src="./logos/shopify.svg" alt="Shopify" height="24"> **[Shopify Store List on Apify](https://apify.com/bright_money/shopify-store-leads)** | Filter by country, theme, app and traffic band. Every row says when we confirmed the store and when we last saw it live. $3 per 1,000 stores. |
+| <img src="./logos/shopify.svg" alt="Shopify" height="24"> **[How many Shopify stores are there?](https://realdatahq.com/reports/shopify-stores)** | Our December 2026 count with charts by theme, app, country and traffic. |
+
+### Social and web scrapers
+
+| | Scraper | Price |
+|---|---|---|
+| <img src="./logos/threads.svg" alt="Threads" height="20"> | [Threads Search](https://apify.com/bright_money/threads-search-scraper), [Comments and Replies](https://apify.com/bright_money/threads-replies-scraper), [Profiles](https://apify.com/bright_money/threads-profile-scraper), [Hashtags](https://apify.com/bright_money/threads-hashtag-scraper), [Mentions Monitor to Slack](https://apify.com/bright_money/threads-mentions-monitor) | From $1 per 1,000 |
+| <img src="./logos/youtube.svg" alt="YouTube" height="20"> | [Transcripts and subtitles](https://apify.com/bright_money/youtube-transcript-scraper), [Comments](https://apify.com/bright_money/youtube-comments-scraper), [Channel emails by keyword](https://apify.com/bright_money/youtube-channel-search) | From $0.40 per 1,000 |
+| <img src="./logos/instagram.svg" alt="Instagram" height="20"> | [Instagram Hashtag top posts](https://apify.com/bright_money/instagram-hashtag-scraper) | Pay per result |
+| <img src="./logos/meta.svg" alt="Meta" height="20"> | [Facebook Ads Library](https://apify.com/bright_money/facebook-ads-library-scraper) | $0.40 per 1,000 ads |
+| <img src="./logos/googlenews.svg" alt="Google News" height="20"> | [Google News with full text](https://apify.com/bright_money/google-news-scraper) | Pay per result |
+| <img src="./logos/google.svg" alt="Google" height="20"> | [AI Visibility Tracker for Google AI Overviews](https://apify.com/bright_money/ai-visibility-tracker) | $0.02 per check |
+| <img src="./logos/apify.svg" alt="Apify" height="20"> | [Email and contact details from any website](https://apify.com/bright_money/website-contact-details-scraper), [Domain enrichment](https://apify.com/bright_money/company-domain-enrichment) | Pay per result |
+
+All scrapers: [apify.com/bright_money](https://apify.com/bright_money).
 
 ### What you can buy
 
