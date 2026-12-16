@@ -6,26 +6,26 @@
   <a href="https://glama.ai/mcp/servers/realdatahq/realdata-techstack"><img src="https://glama.ai/mcp/servers/realdatahq/realdata-techstack/badges/score.svg?v=20261215" alt="Glama MCP score" height="20"></a>
   <a href="https://www.npmjs.com/package/realdata-techstack"><img src="https://img.shields.io/npm/v/realdata-techstack?color=1238ff&label=npm" alt="npm version" height="20"></a>
   <a href="https://www.npmjs.com/package/n8n-nodes-realdata"><img src="https://img.shields.io/badge/n8n-verified%20node-EA4B71" alt="n8n verified node" height="20"></a>
-  <a href="https://realdatahq.com/companies-using"><img src="https://img.shields.io/badge/lists-1%2C353-1238ff" alt="1,353 lists" height="20"></a>
+  <a href="https://realdatahq.com/companies-using"><img src="https://img.shields.io/badge/lists-1%2C604-1238ff" alt="1,604 lists" height="20"></a>
   <a href="https://realdatahq.com/tech-stack-api"><img src="https://img.shields.io/badge/lookups-%243%20per%201%2C000-0b0b14" alt="$3 per 1,000 lookups" height="20"></a>
 </p>
 
 **Real Data turns the public web into clean data you can use the same day.** Three product lines, all paid per result, no subscription:
 
-1. **Tech stack data:** what any website is built with, and lists of the companies using any of 1,353 tools, from our own crawl of 615,818 websites plus HTTP Archive history.
+1. **Tech stack data:** what any website is built with, and lists of the companies using any of 1,604 tools, from our own crawl of 615,818 websites plus HTTP Archive's December 2026 crawl and history.
 2. **Shopify store data:** 910,495 stores confirmed on Shopify, with theme, apps, country and traffic band.
 3. **Social and web scrapers:** Threads, YouTube, Instagram, the Facebook Ads Library, Google News and Google AI Overviews, with no login needed.
 
 ### Popular lists
 
 <table>
-<tr><td width="33%"><img src="./logos/shopify.png" alt="Shopify" height="24"> <a href="https://realdatahq.com/companies-using/shopify"><b>Shopify</b></a><br><sub>13,009 sites · $3 CSV</sub></td><td width="33%"><img src="./logos/hubspot.png" alt="HubSpot" height="24"> <a href="https://realdatahq.com/companies-using/hubspot"><b>HubSpot</b></a><br><sub>25,131 sites · $3 CSV</sub></td><td width="33%"><img src="./logos/salesforce.png" alt="Salesforce" height="24"> <a href="https://realdatahq.com/companies-using/salesforce"><b>Salesforce</b></a><br><sub>13,988 sites · $3 CSV</sub></td></tr>
-<tr><td width="33%"><img src="./logos/klaviyo.png" alt="Klaviyo" height="24"> <a href="https://realdatahq.com/companies-using/klaviyo"><b>Klaviyo</b></a><br><sub>10,111 sites · $3 CSV</sub></td><td width="33%"><img src="./logos/mailchimp.png" alt="Mailchimp" height="24"> <a href="https://realdatahq.com/companies-using/mailchimp"><b>Mailchimp</b></a><br><sub>11,589 sites · $3 CSV</sub></td><td width="33%"><img src="./logos/woocommerce.png" alt="WooCommerce" height="24"> <a href="https://realdatahq.com/companies-using/woocommerce"><b>WooCommerce</b></a><br><sub>14,417 sites · $3 CSV</sub></td></tr>
-<tr><td width="33%"><img src="./logos/stripe.svg" alt="Stripe" height="24"> <a href="https://realdatahq.com/companies-using/stripe"><b>Stripe</b></a><br><sub>9,533 sites · $3 CSV</sub></td><td width="33%"><img src="./logos/zendesk.svg" alt="Zendesk" height="24"> <a href="https://realdatahq.com/companies-using/zendesk"><b>Zendesk</b></a><br><sub>15,186 sites · $3 CSV</sub></td><td width="33%"><img src="./logos/intercom.svg" alt="Intercom" height="24"> <a href="https://realdatahq.com/companies-using/intercom"><b>Intercom</b></a><br><sub>2,317 sites · $3 CSV</sub></td></tr>
-<tr><td width="33%"><img src="./logos/hotjar.svg" alt="Hotjar" height="24"> <a href="https://realdatahq.com/companies-using/hotjar"><b>Hotjar</b></a><br><sub>9,183 sites · $3 CSV</sub></td><td width="33%"><img src="./logos/proofpoint.png" alt="Proofpoint" height="24"> <a href="https://realdatahq.com/companies-using/proofpoint"><b>Proofpoint</b></a><br><sub>10,869 sites · $3 CSV</sub></td><td width="33%"><img src="./logos/powerreviews.png" alt="PowerReviews" height="24"> <a href="https://realdatahq.com/companies-using/powerreviews"><b>PowerReviews</b></a><br><sub>155 sites · $3 CSV</sub></td></tr>
+<tr><td width="33%"><img src="./logos/shopify.png" alt="Shopify" height="24"> <a href="https://realdatahq.com/companies-using/shopify"><b>Shopify</b></a><br><sub>770,131 sites · top 10,000 $3, all $49</sub></td><td width="33%"><img src="./logos/hubspot.png" alt="HubSpot" height="24"> <a href="https://realdatahq.com/companies-using/hubspot"><b>HubSpot</b></a><br><sub>190,798 sites · top 10,000 $3, all $19</sub></td><td width="33%"><img src="./logos/salesforce.png" alt="Salesforce" height="24"> <a href="https://realdatahq.com/companies-using/salesforce"><b>Salesforce</b></a><br><sub>55,636 sites · top 10,000 $3, all $19</sub></td></tr>
+<tr><td width="33%"><img src="./logos/klaviyo.png" alt="Klaviyo" height="24"> <a href="https://realdatahq.com/companies-using/klaviyo"><b>Klaviyo</b></a><br><sub>209,737 sites · top 10,000 $3, all $19</sub></td><td width="33%"><img src="./logos/mailchimp.png" alt="Mailchimp" height="24"> <a href="https://realdatahq.com/companies-using/mailchimp"><b>Mailchimp</b></a><br><sub>349,803 sites · top 10,000 $3, all $49</sub></td><td width="33%"><img src="./logos/woocommerce.png" alt="WooCommerce" height="24"> <a href="https://realdatahq.com/companies-using/woocommerce"><b>WooCommerce</b></a><br><sub>924,024 sites · top 10,000 $3, all $49</sub></td></tr>
+<tr><td width="33%"><img src="./logos/stripe.svg" alt="Stripe" height="24"> <a href="https://realdatahq.com/companies-using/stripe"><b>Stripe</b></a><br><sub>133,247 sites · top 10,000 $3, all $19</sub></td><td width="33%"><img src="./logos/zendesk.svg" alt="Zendesk" height="24"> <a href="https://realdatahq.com/companies-using/zendesk"><b>Zendesk</b></a><br><sub>77,167 sites · top 10,000 $3, all $19</sub></td><td width="33%"><img src="./logos/intercom.svg" alt="Intercom" height="24"> <a href="https://realdatahq.com/companies-using/intercom"><b>Intercom</b></a><br><sub>22,891 sites · top 10,000 $3, all $9</sub></td></tr>
+<tr><td width="33%"><img src="./logos/hotjar.svg" alt="Hotjar" height="24"> <a href="https://realdatahq.com/companies-using/hotjar"><b>Hotjar</b></a><br><sub>188,428 sites · top 10,000 $3, all $19</sub></td><td width="33%"><img src="./logos/proofpoint.png" alt="Proofpoint" height="24"> <a href="https://realdatahq.com/companies-using/proofpoint"><b>Proofpoint</b></a><br><sub>10,869 sites · top 10,000 $3, all $9</sub></td><td width="33%"><img src="./logos/powerreviews.png" alt="PowerReviews" height="24"> <a href="https://realdatahq.com/companies-using/powerreviews"><b>PowerReviews</b></a><br><sub>949 sites · $3 CSV</sub></td></tr>
 </table>
 
-<sub>Counts from our December 2026 crawl. Every list is one CSV for $3: <a href="https://realdatahq.com/companies-using">browse all 1,353 lists</a>.</sub>
+<sub>Counts from our December 2026 crawl plus HTTP Archive's December 2026 crawl. The top 10,000 sites of any list are one CSV for $3; full lists are $3 to $49 by size: <a href="https://realdatahq.com/companies-using">browse all 1,604 lists</a>.</sub>
 
 ### Shopify store data
 
@@ -52,7 +52,7 @@ All scrapers: [apify.com/bright_money](https://apify.com/bright_money).
 
 | | What you get | Price |
 |---|---|---|
-| **[Companies using lists](https://realdatahq.com/companies-using)** | A CSV of every site we found running a tool, with Majestic rank, first and last seen, country guess and a public role email where the site lists one | $3 per list |
+| **[Companies using lists](https://realdatahq.com/companies-using)** | A CSV of every site we found running a tool, with Majestic rank, first and last seen, country guess and a public role email where the site lists one | $3 for the top 10,000 sites of a list; full lists $3 to $49 by size |
 | **[Tech Stack API](https://realdatahq.com/tech-stack-api)** | The tools on any domain; drop in endpoints compatible with BuiltWith and Wappalyzer calls | $3 per 1,000 lookups, packs never expire |
 | **[Stack changes](https://realdatahq.com/switches)** | Sites that added or dropped a tool, by month | 10 lookups per row |
 | **[Apify actors](https://apify.com/bright_money)** | The same data inside Apify, billed per result | From $1.50 per 1,000 |
